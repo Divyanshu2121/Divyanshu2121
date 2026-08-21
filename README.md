@@ -68,15 +68,6 @@
 
 ---
 
-### 📊 GitHub Metrics Dashboard
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Divyanshu2121/Divyanshu2121/main/metrics.svg" alt="metrics dashboard — commits, languages, isometric calendar" width="100%" />
-</p>
-<p align="center"><sub>Auto-refreshes daily via a self-hosted GitHub Action — see setup notes below.</sub></p>
-
----
-
 ### 📜 Certifications
 - ✅ SQL Certification — HackerRank
 - ✅ MongoDB Certification — GeeksforGeeks
@@ -96,4 +87,5 @@
 </p>
 
 <p align="center">📫 Reach me at <b>sharmadivyanshu015@gmail.com</b> — always open to backend engineering opportunities and collaborations!</p>
+
 
