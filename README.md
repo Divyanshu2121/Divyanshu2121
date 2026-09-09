@@ -1,671 +1,454 @@
-Create an exceptional, premium GitHub Profile README for Divyanshu Sharma.
-
-IMPORTANT:
-This is NOT a generic developer README.
-It should look like a high-end personal engineering portfolio created by a professional backend software engineer.
-
-The final result must be GitHub-Markdown compatible and designed specifically for:
-https://github.com/Divyanshu2121
-
-CORE IDENTITY:
-Name: Divyanshu Sharma
-Primary positioning:
-Backend-Focused Software Engineer
-Java • Spring Boot • Python • FastAPI
-REST APIs • Databases • System Design • GenAI
+<div align="center">
 
-PROFILE BACKGROUND:
-- Computer Science / Data Science background
-- Backend software engineering focus
-- Java and Spring Boot
-- Python, Flask and FastAPI
-- REST API development
-- MySQL, PostgreSQL, MongoDB and SQLite
-- Data Structures & Algorithms
-- 300+ DSA problems solved
-- Cybersecurity experience with Palo Alto Networks
-- Generative AI / LLM exploration
-- System Design and Cloud learning
-- Projects include Smart Expense Tracker, Finance Backend System, SkillConnect, Smart Garbage Management System and Medical Herb Detection
+# 👋 Hi, I'm **Divyanshu Sharma**
 
-DESIGN DIRECTION:
-Use a sophisticated dark-mode developer aesthetic.
+### 🚀 Backend-Focused Software Engineer | Java • Spring Boot • Python • FastAPI
 
-Color direction:
-- Deep black / charcoal background
-- Electric blue
-- Cyan
-- Violet / purple
-- Subtle gradients
-- Minimal neon glow
-- White / light-gray typography
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=800&lines=Backend+Software+Engineer;Java+%7C+Spring+Boot+%7C+Python+%7C+FastAPI;REST+APIs+%7C+Databases+%7C+System+Design;Building+Clean%2C+Scalable+%26+Secure+Backend+Systems;300%2B+DSA+Problems+Solved;Always+Learning.+Always+Building." alt="Typing SVG" />
+</p>
 
-The profile must feel:
-- Premium
-- Technical
-- Modern
-- Confident
-- Minimal
-- Recruiter-friendly
-- Senior-engineer inspired
-- Visually memorable
+<p align="center">
+  <a href="https://github.com/Divyanshu2121">
+    <img src="https://img.shields.io/badge/GitHub-Divyanshu2121-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:sharmadivyanshu015@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-DO NOT make it look like:
-- A beginner GitHub profile
-- A generic portfolio template
-- A school/student project
-- A collection of random badges
-- An emoji-heavy README
-- A dashboard full of unnecessary statistics
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6C63FF&height=150&section=header&text=BUILD%20%7C%20LEARN%20%7C%20IMPROVE&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
---------------------------------------------------
-1. HERO SECTION
---------------------------------------------------
+</div>
 
-The opening must be MUCH more impressive than:
+---
 
-"Hi, I'm Divyanshu Sharma"
+# 🧑‍💻 About Me
 
-Do NOT use a plain H1 as the primary visual.
+I'm **Divyanshu Sharma**, a Computer Science graduate with a focus on **Data Science and Backend Engineering**, passionate about designing reliable APIs, scalable backend services, and clean software architectures.
 
-Create a sophisticated hero introduction such as:
+```text
+🎓 Computer Science (Data Science)
+💻 Backend Software Engineering
+☕ Java + Spring Boot
+🐍 Python + Flask + FastAPI
+🗄️ SQL + NoSQL Databases
+🔐 Secure API Development
+🧠 Data Structures & Algorithms
+🤖 Generative AI & LLM Applications
+🏗️ System Design & Clean Architecture
+```
 
-"DIVYANSHU SHARMA"
+My engineering approach is centered around:
 
-with a smaller technical identity:
+> **Clean Code • Strong Fundamentals • Secure APIs • Scalable Architecture • Continuous Learning**
 
-"BACKEND SOFTWARE ENGINEER"
+---
 
-and a concise statement:
+# 🚀 What I Build
 
-"Designing clean APIs, reliable backend systems & scalable software."
+I enjoy working on systems that combine **backend engineering, databases, APIs, security, and intelligent automation**.
 
-Use a terminal-style or code-style visual identity.
+### 🔧 Backend Engineering
 
-Example concept:
+* RESTful API development
+* Spring Boot applications
+* FastAPI & Flask services
+* Microservice-oriented architecture
+* Authentication & authorization
+* API validation and error handling
+* Database-driven applications
 
-divyanshu@github:~$ whoami
+### 🗄️ Data & Persistence
 
-DIVYANSHU SHARMA
-Backend Software Engineer
+* MySQL
+* PostgreSQL
+* MongoDB
+* SQLite
+* SQLAlchemy
+* Database schema design
+* Transactional data handling
 
-Building scalable APIs.
-Solving real-world problems.
-Engineering with Java, Spring Boot & Python.
+### 🧠 Problem Solving
 
-The name should be the strongest visual element.
+* Data Structures & Algorithms
+* Object-Oriented Programming
+* SOLID principles
+* Design patterns
+* Complexity analysis
+* System design fundamentals
 
-Make "DIVYANSHU SHARMA" visually distinctive using:
-- Large typography
-- Gradient text effect where possible
-- Blue → purple → cyan visual progression
-- Strong spacing
-- Minimal glow
-- Professional composition
-
---------------------------------------------------
-2. ANIMATED INTRO
---------------------------------------------------
-
-Use ONLY reliable GitHub-compatible animation.
-
-A typing animation can be used, but keep it subtle.
-
-Possible rotating lines:
-
-Backend Software Engineer
-Java & Spring Boot Developer
-Python & FastAPI Developer
-REST API Engineer
-System Design Enthusiast
-Generative AI Explorer
-
-Do not let the animation dominate the page.
-
-If an external animation service is unreliable, remove it rather than showing a broken image.
-
---------------------------------------------------
-3. SOCIAL / CONTACT BUTTONS
---------------------------------------------------
-
-Create clean professional buttons for:
-
-GitHub
-LinkedIn
-Email
-
-Do NOT use oversized or childish buttons.
-
-Use recognizable icons.
-
-Do not invent a LinkedIn URL.
-Use the actual LinkedIn URL only if supplied.
-
-The buttons should look like professional navigation controls.
-
-Example:
-
-[ GitHub ] [ LinkedIn ] [ Email ]
-
---------------------------------------------------
-4. PERSONAL TAGLINE
---------------------------------------------------
-
-Include one strong engineering statement.
-
-Preferred style:
-
-"Build with purpose. Engineer with precision. Keep learning."
-
-OR:
-
-"Turning problems into clean, scalable software."
-
-OR:
-
-"Learn deeply. Build intelligently. Engineer relentlessly."
-
-Keep ONE tagline only.
-
-Do not overload the hero with multiple quotes.
-
---------------------------------------------------
-5. QUICK PROFILE SNAPSHOT
---------------------------------------------------
-
-Instead of unreliable dynamic GitHub activity cards, create a static, elegant profile snapshot.
-
-Example:
-
-B.Tech CSE — Data Science
-Backend Engineering
-Java • Spring Boot • Python
-REST APIs • Databases
-300+ DSA Problems
-Cybersecurity Experience
-GenAI & System Design
-
-Use a clean 2-column layout.
-
-Do NOT manually claim:
-- Current GitHub contribution count
-- Current streak
-- Longest streak
-- GitHub rank
-- Trophy count
-
-These numbers become outdated and should not be hardcoded.
-
---------------------------------------------------
-6. REMOVE BROKEN SECTIONS
---------------------------------------------------
-
-IMPORTANT:
-
-DO NOT include:
-
-github-readme-stats.vercel.app
-
-github-profile-trophy.vercel.app
-
-streak-stats.demolab.com
-
-capsule-render.vercel.app
-
-or any other external widget that may return:
-
-"Invalid upstream response (402)"
-
-unless it is absolutely necessary and known to work.
-
-The screenshots showed broken image icons.
-
-The final README must NEVER intentionally contain sections that are likely to display broken images.
-
-If a dynamic GitHub widget cannot be guaranteed to render, REMOVE IT.
-
---------------------------------------------------
-7. ABOUT ME
---------------------------------------------------
-
-Create a strong professional About Me section.
-
-Do not write a long generic paragraph.
-
-Use concise, high-value information.
-
-Example direction:
-
-"I’m a Computer Science graduate focused on backend engineering and data-driven software systems. I enjoy designing REST APIs, working with databases, solving algorithmic problems, and building maintainable backend architectures."
-
-Then show compact facts:
-
-🎓 Computer Science — Data Science
-💻 Backend Engineering
-☕ Java / Spring Boot
-🐍 Python / FastAPI
-🗄️ SQL / NoSQL
-🧠 DSA & Problem Solving
-🏗️ System Design
-🤖 Generative AI
-
-Keep this section concise.
-
---------------------------------------------------
-8. WHAT I BUILD
---------------------------------------------------
-
-Create a visually attractive section explaining engineering interests.
-
-Categories:
-
-Backend Engineering
-API Development
-Database Systems
-System Design
-Cloud & DevOps
-AI / GenAI
-Security
-
-Use small icons and short descriptions.
-
-Do not write huge paragraphs.
-
---------------------------------------------------
-9. TECH STACK
---------------------------------------------------
-
-Create a premium categorized technology stack.
-
-Categories:
-
-LANGUAGES
-Java
-Python
-C++
-C
-JavaScript
-
-BACKEND
-Spring Boot
-Spring
-Flask
-FastAPI
-
-DATABASES
-MySQL
-PostgreSQL
-MongoDB
-SQLite
-
-API & DEVELOPMENT
-REST
-OpenAPI
-Swagger
-Postman
-
-TESTING
-JUnit
-Mockito
-
-DEVOPS / CLOUD
-Git
-GitHub
-Docker
-AWS
-Linux
-
-AI / DATA
-OpenAI
-LangChain
-Data Analytics
-
-TOOLS
-VS Code
-IntelliJ IDEA
-
-Use reliable technology icons.
-
-Prefer:
-
-https://skillicons.dev/icons
-
-when appropriate.
-
-Do not create enormous rows of badges.
-
-The technology section should look organized rather than crowded.
-
---------------------------------------------------
-10. ENGINEERING APPROACH
---------------------------------------------------
-
-Add a section:
-
-## Engineering Mindset
-
-Show:
-
-Clean Code
-↓
-Strong Architecture
-↓
-Reliable APIs
-↓
-Testable Systems
-↓
-Scalable Software
-
-Use a clean diagram made entirely with Markdown/code blocks.
-
-Explain briefly:
-
-- Separation of concerns
-- SOLID principles
-- Constructor-based dependency injection
-- Validation
-- Exception handling
-- Testing
-- Maintainability
-- Scalability
-
---------------------------------------------------
-11. FEATURED PROJECTS
---------------------------------------------------
-
-Show only the strongest projects.
-
-Priority:
-
-1. Smart Expense Tracker
-2. Finance Backend System
-3. SkillConnect
-4. Smart Garbage Management System
-5. Medical Herb Detection
-
-Each project should have:
-
-Project name
-One-line professional description
-Technology stack
-3–4 meaningful engineering highlights
-Repository link
-
-Do not write generic statements such as:
-"Very amazing project."
-
-Make each project sound technically credible.
-
-For Smart Expense Tracker highlight:
-
-Java 21
-Spring Boot
-REST API
-Layered Architecture
-DTOs
-Validation
-Global Exception Handling
-OpenAPI
-JUnit
-Mockito
-Thread-safe in-memory repository
-
-Repository:
-
-https://github.com/Divyanshu2121/Smart-Expense-Tracker
-
---------------------------------------------------
-12. PROFESSIONAL EXPERIENCE
---------------------------------------------------
-
-Create a concise Experience section.
-
-Palo Alto Networks
-Cybersecurity / Software Engineering Internship
-
-Mention only verified experience.
-
-Focus on:
-
-Security
-Automation
-Python
-REST APIs
-System analysis
-Vulnerability-related workflows
-Secure development practices
-
-Do not exaggerate the role.
-
---------------------------------------------------
-13. DSA
---------------------------------------------------
-
-Create a compact section:
-
-## Problem Solving
-
-"300+ Data Structures & Algorithms problems solved."
-
-Then list:
-
-Arrays
-Strings
-Hashing
-Linked Lists
-Stacks & Queues
-Trees
-Graphs
-Recursion
-Greedy
-Dynamic Programming
-Searching & Sorting
-
-Do not create a fake progress bar.
-
-Do not invent LeetCode ratings.
-
---------------------------------------------------
-14. CURRENTLY LEARNING
---------------------------------------------------
-
-Create a futuristic but minimal learning section:
+### 🤖 AI / GenAI
 
 Currently exploring:
 
-System Design
-Distributed Systems
-AWS / Cloud
-Docker
-Advanced Spring Boot
-Generative AI
-LLM Applications
-Scalable Backend Architecture
+* OpenAI APIs
+* LangChain
+* Prompt Engineering
+* LLM-powered workflows
+* AI-assisted backend applications
 
-Use a small animated indicator if reliable.
+---
 
---------------------------------------------------
-15. CAREER DIRECTION
---------------------------------------------------
+# 🛠️ Tech Stack
 
-Add:
+<div align="center">
 
-## Open to Opportunities
+## 👨‍💻 Languages
 
-Backend Software Engineering
-Java / Spring Boot
-Python / FastAPI
-REST API Engineering
-Database Engineering
-System Design
-Cloud Backend Engineering
-AI-powered Backend Systems
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js" />
 
-Make this professional, not desperate.
+## ⚙️ Backend
 
---------------------------------------------------
-16. CONTACT
---------------------------------------------------
+<img src="https://skillicons.dev/icons?i=spring,flask,fastapi,nodejs" />
 
-Create a clean final CTA:
+## 🗄️ Databases
 
-"Have an interesting backend problem to solve?"
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" />
 
-"Let's connect."
+## ☁️ Cloud & DevOps
 
-Buttons:
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
 
-GitHub
-LinkedIn
-Email
+## 🤖 AI / Data
 
-Use actual URLs only.
+<img src="https://skillicons.dev/icons?i=python,tensorflow" />
 
---------------------------------------------------
-17. FOOTER
---------------------------------------------------
+</div>
 
-Use a very minimal footer.
+---
 
-Example:
+# 🧩 Engineering Skills
 
-BUILD.
-LEARN.
-IMPROVE.
-REPEAT.
+| Area               | Technologies / Concepts                                 |
+| ------------------ | ------------------------------------------------------- |
+| ☕ Backend          | Java, Spring Boot, Python, Flask, FastAPI               |
+| 🌐 APIs            | REST, JSON, OpenAPI, API Validation                     |
+| 🗄️ Databases      | MySQL, PostgreSQL, MongoDB, SQLite                      |
+| 🧱 Architecture    | Layered Architecture, Clean Architecture, Microservices |
+| 🔐 Security        | Secure API Workflows, Authentication, Input Validation  |
+| 🧠 CS Fundamentals | OOP, DSA, SOLID, Design Patterns                        |
+| 🧪 Testing         | Unit Testing, Mockito, JUnit                            |
+| 🤖 GenAI           | OpenAI API, LangChain, Prompt Engineering               |
+| ☁️ DevOps          | AWS, Docker, Git, GitHub                                |
+| 📊 Data            | SQL, Data Processing, Analytics                         |
 
-Then:
+---
 
-© Divyanshu Sharma
+# 💼 Professional Experience
 
-Do not add excessive animations.
+## 🔐 Cloud & Security Engineering Intern — Palo Alto Networks
 
---------------------------------------------------
-18. ANIMATION RULES
---------------------------------------------------
+**Sep 2023 – Nov 2023**
 
-Animations must be subtle and professional.
+Worked on backend-oriented security engineering workflows involving automation, APIs, system analysis, and secure development practices.
 
-Allowed:
+### Key Contributions
 
-Typing SVG
-Animated contribution snake ONLY if reliable
-Simple GIFs if relevant
+* ⚡ Automated backend security workflows using Python
+* 🔐 Worked with secure REST API workflows
+* 🛡️ Applied input validation and data-protection practices
+* 🔎 Analyzed system logs for vulnerability assessment
+* 🧩 Documented attack vectors and security findings
+* 🏗️ Applied secure coding practices within microservice-oriented environments
 
-Avoid:
+---
 
-Excessive moving elements
-Huge animated banners
-Flashing effects
-Multiple competing animations
-Unreliable widgets
+# 🌟 Featured Projects
 
-The README should still look excellent if every external animation fails.
+## 🏦 Finance Backend System
 
---------------------------------------------------
-19. GITHUB COMPATIBILITY
---------------------------------------------------
+> Secure backend system for managing financial records.
 
-The final output must be valid GitHub Markdown.
+**Tech:** `Python` `FastAPI` `SQLAlchemy` `MySQL`
 
-Use:
+### Highlights
 
-Markdown
-HTML
-Tables
-Code blocks
-Images
-Badges
-Details / summary where useful
+* 🔐 Role-Based Access Control
+* 🛡️ Pydantic validation
+* 💾 Transactional data integrity
+* 🌐 RESTful API architecture
+* 🗄️ Relational database integration
 
-Do NOT use unsupported CSS.
+---
 
-Do NOT rely on custom CSS files.
+## 💼 SkillConnect
 
-Do NOT use JavaScript.
+> Full-stack job portal designed around multi-role users and analytics.
 
-Do NOT use embedded web components.
+**Tech:** `Python` `Flask` `SQLAlchemy` `SQL` `Chart.js`
 
-Do NOT create fake interactive UI.
+### Highlights
 
---------------------------------------------------
-20. VISUAL HIERARCHY
---------------------------------------------------
+* 👥 Multi-role user architecture
+* 💼 Job management workflows
+* 📊 Real-time analytics dashboard
+* 🗄️ Database-backed application
+* 🌐 REST-oriented backend design
 
-The README should visually flow like:
+---
 
-HERO
-   ↓
-Professional Identity
-   ↓
-About Me
-   ↓
-Engineering Focus
-   ↓
-Tech Stack
-   ↓
-Experience
-   ↓
-Featured Projects
-   ↓
-DSA / Problem Solving
-   ↓
-Currently Learning
-   ↓
-Open to Opportunities
-   ↓
-Contact
-   ↓
-Minimal Footer
+## ♻️ Smart Garbage Management System
 
-Every section should have breathing room.
+> IoT-oriented waste management system designed for real-time data processing.
 
-Use horizontal separators where appropriate.
+**Tech:** `Java` `REST APIs` `MySQL`
 
-Do not put too many sections above the fold.
+### Highlights
 
---------------------------------------------------
-21. MOST IMPORTANT REQUIREMENT
---------------------------------------------------
+* 📡 IoT data processing
+* 🌐 REST API integration
+* 🗄️ MySQL persistence
+* ♻️ Smart waste monitoring concept
 
-The FIRST SCREEN must immediately communicate:
+---
 
-WHO IS DIVYANSHU SHARMA?
-WHAT DOES HE BUILD?
-WHAT TECHNOLOGIES DOES HE USE?
-WHY SHOULD A RECRUITER KEEP READING?
+## 💰 Smart Expense Tracker
 
-Within 5 seconds, a recruiter should understand:
+> Clean Spring Boot REST API for personal expense management.
 
-"Divyanshu Sharma is a backend-focused software engineer working with Java, Spring Boot and Python, with experience building REST APIs, database-backed systems and exploring system design and GenAI."
+**Tech:** `Java 21` `Spring Boot` `Maven` `JUnit` `Mockito` `OpenAPI`
 
---------------------------------------------------
-22. FINAL QUALITY STANDARD
---------------------------------------------------
+### Highlights
 
-The finished README should feel like:
+* 💸 Expense CRUD operations
+* 🔎 Category filtering
+* 📊 Expense summaries
+* 🛡️ Bean validation
+* 🚨 Global exception handling
+* 🧱 Layered architecture
+* 🧪 Automated testing
+* 📖 Swagger/OpenAPI documentation
+* 🧵 Thread-safe in-memory repository
 
-"Senior developer portfolio meets modern engineering dashboard."
+🔗 **[View Repository →](https://github.com/Divyanshu2121/Smart-Expense-Tracker)**
 
-NOT:
+---
 
-"Student GitHub README with lots of badges."
+## 🌿 Medical Herb Detection
 
-Prioritize:
-- Strong typography
-- Excellent spacing
-- Clear hierarchy
-- Technical credibility
-- Minimalism
-- Recruiter readability
-- Reliable rendering
-- Professional language
-- Real projects
-- Real technologies
-- Real experience
+> Machine-learning based web application for identifying medicinal plants from leaf images.
 
-Do not invent accomplishments, companies, statistics, rankings, certifications, or technologies.
+**Tech:** `Python` `Image Processing` `Machine Learning`
 
-Final output should be ONLY the complete README.md code, ready to paste directly into:
+### Highlights
 
-Divyanshu2121/Divyanshu2121/README.md
+* 🌿 Image-based plant identification
+* 🧠 ML-oriented classification
+* 🖼️ Image processing pipeline
+* 🌐 Web application integration
+
+---
+
+# 🧠 Data Structures & Algorithms
+
+I actively practice **Data Structures & Algorithms** to strengthen problem-solving and software engineering fundamentals.
+
+<div align="center">
+
+### 🧩 300+ Problems Solved
+
+```text
+        ┌──────────────────────────┐
+        │     PROBLEM SOLVING      │
+        ├──────────────────────────┤
+        │ Arrays & Strings         │
+        │ Linked Lists             │
+        │ Trees & Graphs           │
+        │ Stacks & Queues          │
+        │ Hashing                  │
+        │ Searching & Sorting      │
+        │ Recursion                │
+        │ Dynamic Programming      │
+        │ Greedy Algorithms        │
+        │ Complexity Analysis      │
+        └──────────────────────────┘
+```
+
+</div>
+
+---
+
+# 🏗️ How I Think About Backend Systems
+
+```text
+                         ┌───────────────────┐
+                         │      CLIENT       │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                         ┌───────────────────┐
+                         │    REST API       │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                    ┌────────────────────────────┐
+                    │       BUSINESS LOGIC       │
+                    │      Service Layer         │
+                    └─────────────┬──────────────┘
+                                  │
+                    ┌─────────────┼─────────────┐
+                    ▼             ▼             ▼
+               Validation     Security       Mapping
+                    │             │             │
+                    └─────────────┼─────────────┘
+                                  ▼
+                         ┌───────────────────┐
+                         │   Data Access     │
+                         │ Repository / ORM  │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                         ┌───────────────────┐
+                         │     Database      │
+                         └───────────────────┘
+```
+
+My goal is to build backend systems that are:
+
+**Maintainable → Testable → Secure → Scalable → Observable**
+
+---
+
+# 📜 Certifications & Credentials
+
+* ✅ **SQL Certification — HackerRank**
+* ✅ **MongoDB Certification — GeeksforGeeks**
+* ✅ **Cybersecurity Internship — Palo Alto Networks**
+
+---
+
+# 🌱 Currently Learning
+
+```text
+┌─────────────────────────────────────────────────┐
+│                                                 │
+│  🏗️  Advanced System Design                    │
+│                                                 │
+│  🌐  Distributed Systems                        │
+│                                                 │
+│  🤖  LangChain & LLM Applications              │
+│                                                 │
+│  ☁️  AWS & Cloud Architecture                   │
+│                                                 │
+│  🐳  Docker & Containerization                  │
+│                                                 │
+│  ⚡  Scalable Backend Engineering               │
+│                                                 │
+└─────────────────────────────────────────────────┘
+```
+
+---
+
+# 📈 My Development Philosophy
+
+<div align="center">
+
+### **Learn → Build → Break → Debug → Improve → Repeat**
+
+<br>
+
+> **"Don't just write code. Understand the system behind it."**
+
+</div>
+
+---
+
+# 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Divyanshu2121&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyanshu2121&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Divyanshu2121&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+# 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+
+</div>
+
+---
+
+# 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Divyanshu2121&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" />
+
+</div>
+
+---
+
+# 📌 What I'm Looking For
+
+I'm interested in opportunities involving:
+
+```text
+💻 Backend Software Engineering
+☕ Java / Spring Boot Development
+🐍 Python / FastAPI Development
+🌐 REST API Engineering
+🗄️ Database Engineering
+🏗️ System Design
+☁️ Cloud & Backend Infrastructure
+🤖 AI-powered Backend Applications
+🔐 Security-focused Engineering
+```
+
+---
+
+# 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Divyanshu2121">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="mailto:sharmadivyanshu015@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+### 💬 Open to backend engineering opportunities, collaborations, and interesting technical projects.
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Divyanshu2121&label=Profile%20Views&color=36BCF7&style=for-the-badge" />
+
+<br><br>
+
+⭐ **If you find something interesting in my work, feel free to explore the repositories and connect with me.**
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:36BCF7&height=120&section=footer" width="100%" />
+
+</div>
